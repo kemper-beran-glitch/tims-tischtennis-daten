@@ -1,0 +1,3525 @@
+{
+"stand": "2026-12-18",
+"leagues": {
+"kk3": {
+"name": "3. Kreisklasse",
+"short": "3. KK",
+"group": 518331,
+"myTeam": "Mombacher TV VI",
+"teamId": 3082244,
+"url": "https://www.mytischtennis.de/click-tt/RTTVR/26--27/ligen/3._Kreisklasse/gruppe/518331/tabelle/gesamt",
+"table": [
+{
+"team": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"s": 10,
+"u": 1,
+"n": 1,
+"sp": "86:34",
+"p": "21:3",
+"pp": 21,
+"mark": "up"
+},
+{
+"team": "Post SV Mainz II",
+"s": 10,
+"u": 1,
+"n": 1,
+"sp": "86:34",
+"p": "21:3",
+"pp": 21,
+"mark": "up"
+},
+{
+"team": "TTV Nierstein V",
+"s": 9,
+"u": 0,
+"n": 3,
+"sp": "82:38",
+"p": "18:6",
+"pp": 18,
+"mark": ""
+},
+{
+"team": "TSV Ebersheim III",
+"s": 7,
+"u": 3,
+"n": 2,
+"sp": "71:49",
+"p": "17:7",
+"pp": 17,
+"mark": ""
+},
+{
+"team": "DJK SV RW Finthen VIII",
+"s": 6,
+"u": 2,
+"n": 4,
+"sp": "72:48",
+"p": "14:10",
+"pp": 14,
+"mark": ""
+},
+{
+"team": "TGM Gonsenheim VI",
+"s": 6,
+"u": 1,
+"n": 5,
+"sp": "61:59",
+"p": "13:11",
+"pp": 13,
+"mark": ""
+},
+{
+"team": "SG Selzen-Köngernheim III",
+"s": 4,
+"u": 4,
+"n": 4,
+"sp": "63:57",
+"p": "12:12",
+"pp": 12,
+"mark": ""
+},
+{
+"team": "TV Dienheim IV",
+"s": 4,
+"u": 2,
+"n": 6,
+"sp": "53:67",
+"p": "10:14",
+"pp": 10,
+"mark": ""
+},
+{
+"team": "TTSG Sörgenloch/Zornheim X",
+"s": 3,
+"u": 3,
+"n": 6,
+"sp": "40:80",
+"p": "9:15",
+"pp": 9,
+"mark": "down"
+},
+{
+"team": "DJK SV RW Finthen IX",
+"s": 3,
+"u": 1,
+"n": 8,
+"sp": "47:73",
+"p": "7:17",
+"pp": 7,
+"mark": "down"
+},
+{
+"team": "TGM Budenheim VII",
+"s": 1,
+"u": 4,
+"n": 7,
+"sp": "46:74",
+"p": "6:18",
+"pp": 6,
+"mark": "down"
+},
+{
+"team": "Mombacher TV VI",
+"s": 2,
+"u": 0,
+"n": 10,
+"sp": "40:80",
+"p": "4:20",
+"pp": 4,
+"mark": "down"
+},
+{
+"team": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"s": 1,
+"u": 2,
+"n": 9,
+"sp": "33:87",
+"p": "4:20",
+"pp": 4,
+"mark": "down"
+}
+],
+"games": [
+{
+"d": "2026-08-17",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "TSV Ebersheim III",
+"r": "4:6"
+},
+{
+"d": "2026-08-19",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": "8:2"
+},
+{
+"d": "2026-08-20",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "Post SV Mainz II",
+"r": "4:6"
+},
+{
+"d": "2026-08-27",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "DJK SV RW Finthen VIII",
+"r": "2:8"
+},
+{
+"d": "2026-08-27",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "TTV Nierstein V",
+"r": "4:6"
+},
+{
+"d": "2026-08-28",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "TV Dienheim IV",
+"r": "2:8"
+},
+{
+"d": "2026-08-28",
+"t": "20:00",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "Mombacher TV VI",
+"r": "6:4"
+},
+{
+"d": "2026-09-03",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "SG Selzen-Köngernheim III",
+"r": "5:5"
+},
+{
+"d": "2026-09-03",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "DJK SV RW Finthen VIII",
+"r": "7:3"
+},
+{
+"d": "2026-09-04",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": "7:3"
+},
+{
+"d": "2026-09-04",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "DJK SV RW Finthen IX",
+"r": "8:2"
+},
+{
+"d": "2026-09-09",
+"t": "20:00",
+"h": "DJK SV RW Finthen VIII",
+"a": "SG Selzen-Köngernheim III",
+"r": "5:5"
+},
+{
+"d": "2026-09-11",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "TGM Gonsenheim VI",
+"r": "9:1"
+},
+{
+"d": "2026-09-11",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "Post SV Mainz II",
+"r": "3:7"
+},
+{
+"d": "2026-09-11",
+"t": "20:00",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": "0:10"
+},
+{
+"d": "2026-09-14",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "TGM Budenheim VII",
+"r": "6:4"
+},
+{
+"d": "2026-09-16",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "TSV Ebersheim III",
+"r": "5:5"
+},
+{
+"d": "2026-09-17",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "TTV Nierstein V",
+"r": "9:1"
+},
+{
+"d": "2026-09-17",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "TV Dienheim IV",
+"r": "4:6"
+},
+{
+"d": "2026-09-17",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "Mombacher TV VI",
+"r": "6:4"
+},
+{
+"d": "2026-09-18",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": "5:5"
+},
+{
+"d": "2026-09-18",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "TSV Ebersheim III",
+"r": "5:5"
+},
+{
+"d": "2026-09-23",
+"t": "20:00",
+"h": "DJK SV RW Finthen VIII",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": "9:1"
+},
+{
+"d": "2026-09-24",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": "3:7"
+},
+{
+"d": "2026-09-25",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "TGM Gonsenheim VI",
+"r": "5:5"
+},
+{
+"d": "2026-09-25",
+"t": "20:00",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "DJK SV RW Finthen IX",
+"r": "5:5"
+},
+{
+"d": "2026-09-28",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "SG Selzen-Köngernheim III",
+"r": "3:7"
+},
+{
+"d": "2026-09-30",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "DJK SV RW Finthen IX",
+"r": "8:2"
+},
+{
+"d": "2026-10-01",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": "10:0"
+},
+{
+"d": "2026-10-02",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "TTV Nierstein V",
+"r": "4:6"
+},
+{
+"d": "2026-10-02",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "Post SV Mainz II",
+"r": "8:2"
+},
+{
+"d": "2026-10-02",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "DJK SV RW Finthen VIII",
+"r": "2:8"
+},
+{
+"d": "2026-10-08",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "TSV Ebersheim III",
+"r": "7:3"
+},
+{
+"d": "2026-10-08",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": "5:5"
+},
+{
+"d": "2026-10-09",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "Mombacher TV VI",
+"r": "8:2"
+},
+{
+"d": "2026-10-09",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "TGM Budenheim VII",
+"r": "5:5"
+},
+{
+"d": "2026-10-14",
+"t": "20:00",
+"h": "DJK SV RW Finthen VIII",
+"a": "TV Dienheim IV",
+"r": "7:3"
+},
+{
+"d": "2026-10-15",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "DJK SV RW Finthen IX",
+"r": "7:3"
+},
+{
+"d": "2026-10-16",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "Mombacher TV VI",
+"r": "6:4"
+},
+{
+"d": "2026-10-16",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "SG Selzen-Köngernheim III",
+"r": "7:3"
+},
+{
+"d": "2026-10-16",
+"t": "20:00",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "Post SV Mainz II",
+"r": "1:9"
+},
+{
+"d": "2026-10-21",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "TGM Gonsenheim VI",
+"r": "7:3"
+},
+{
+"d": "2026-10-21",
+"t": "20:00",
+"h": "DJK SV RW Finthen VIII",
+"a": "Post SV Mainz II",
+"r": "4:6"
+},
+{
+"d": "2026-10-22",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": "9:1"
+},
+{
+"d": "2026-10-23",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "DJK SV RW Finthen IX",
+"r": "10:0"
+},
+{
+"d": "2026-10-23",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": "1:9"
+},
+{
+"d": "2026-10-23",
+"t": "20:00",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "TSV Ebersheim III",
+"r": "8:2"
+},
+{
+"d": "2026-10-26",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "DJK SV RW Finthen VIII",
+"r": "2:8"
+},
+{
+"d": "2026-10-29",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "TTV Nierstein V",
+"r": "0:10"
+},
+{
+"d": "2026-10-30",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "TV Dienheim IV",
+"r": "8:2"
+},
+{
+"d": "2026-10-30",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "TGM Gonsenheim VI",
+"r": "4:6"
+},
+{
+"d": "2026-11-04",
+"t": "20:00",
+"h": "DJK SV RW Finthen VIII",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": "4:6"
+},
+{
+"d": "2026-11-05",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "TGM Budenheim VII",
+"r": "9:1"
+},
+{
+"d": "2026-11-05",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "SG Selzen-Köngernheim III",
+"r": "4:6"
+},
+{
+"d": "2026-11-06",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "TGM Budenheim VII",
+"r": "5:5"
+},
+{
+"d": "2026-11-06",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "TTV Nierstein V",
+"r": "1:9"
+},
+{
+"d": "2026-11-09",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "TV Dienheim IV",
+"r": "6:4"
+},
+{
+"d": "2026-11-12",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": "8:2"
+},
+{
+"d": "2026-11-13",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "DJK SV RW Finthen VIII",
+"r": "5:5"
+},
+{
+"d": "2026-11-13",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": "4:6"
+},
+{
+"d": "2026-11-18",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "TGM Budenheim VII",
+"r": "7:3"
+},
+{
+"d": "2026-11-19",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "Mombacher TV VI",
+"r": "10:0"
+},
+{
+"d": "2026-11-19",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": "9:1"
+},
+{
+"d": "2026-11-19",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "TV Dienheim IV",
+"r": "4:6"
+},
+{
+"d": "2026-11-20",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "TSV Ebersheim III",
+"r": "4:6"
+},
+{
+"d": "2026-11-20",
+"t": "20:30",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "DJK SV RW Finthen VIII",
+"r": "2:8"
+},
+{
+"d": "2026-11-23",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": "2:8"
+},
+{
+"d": "2026-11-26",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "DJK SV RW Finthen IX",
+"r": "8:2"
+},
+{
+"d": "2026-11-27",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": "9:1"
+},
+{
+"d": "2026-11-27",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "TGM Gonsenheim VI",
+"r": "9:1"
+},
+{
+"d": "2026-11-27",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "SG Selzen-Köngernheim III",
+"r": "5:5"
+},
+{
+"d": "2026-12-02",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "Post SV Mainz II",
+"r": "4:6"
+},
+{
+"d": "2026-12-02",
+"t": "20:00",
+"h": "DJK SV RW Finthen VIII",
+"a": "TTV Nierstein V",
+"r": "3:7"
+},
+{
+"d": "2026-12-03",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": "9:1"
+},
+{
+"d": "2026-12-03",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "Mombacher TV VI",
+"r": "7:3"
+},
+{
+"d": "2026-12-03",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "TGM Gonsenheim VI",
+"r": "7:3"
+},
+{
+"d": "2026-12-04",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": "3:7"
+},
+{
+"d": "2026-12-04",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": "9:1"
+},
+{
+"d": "2027-01-11",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "TTV Nierstein V",
+"r": null
+},
+{
+"d": "2027-01-13",
+"t": "20:15",
+"h": "DJK SV RW Finthen VIII",
+"a": "DJK SV RW Finthen IX",
+"r": null
+},
+{
+"d": "2027-01-14",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "DJK SV RW Finthen VIII",
+"r": null
+},
+{
+"d": "2027-01-15",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": null
+},
+{
+"d": "2027-01-15",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "TV Dienheim IV",
+"r": null
+},
+{
+"d": "2027-01-15",
+"t": "20:30",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "TGM Budenheim VII",
+"r": null
+},
+{
+"d": "2027-01-20",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": null
+},
+{
+"d": "2027-01-20",
+"t": "20:00",
+"h": "DJK SV RW Finthen VIII",
+"a": "Mombacher TV VI",
+"r": null
+},
+{
+"d": "2027-01-21",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "TGM Gonsenheim VI",
+"r": null
+},
+{
+"d": "2027-01-21",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "TSV Ebersheim III",
+"r": null
+},
+{
+"d": "2027-01-22",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "Post SV Mainz II",
+"r": null
+},
+{
+"d": "2027-01-25",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": null
+},
+{
+"d": "2027-01-27",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "DJK SV RW Finthen VIII",
+"r": null
+},
+{
+"d": "2027-01-28",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "TSV Ebersheim III",
+"r": null
+},
+{
+"d": "2027-01-29",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "SG Selzen-Köngernheim III",
+"r": null
+},
+{
+"d": "2027-01-29",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "DJK SV RW Finthen IX",
+"r": null
+},
+{
+"d": "2027-01-29",
+"t": "20:30",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "TTV Nierstein V",
+"r": null
+},
+{
+"d": "2027-02-04",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "Post SV Mainz II",
+"r": null
+},
+{
+"d": "2027-02-04",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": null
+},
+{
+"d": "2027-02-05",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "DJK SV RW Finthen IX",
+"r": null
+},
+{
+"d": "2027-02-05",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": null
+},
+{
+"d": "2027-02-05",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "Mombacher TV VI",
+"r": null
+},
+{
+"d": "2027-02-08",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "SG Selzen-Köngernheim III",
+"r": null
+},
+{
+"d": "2027-02-10",
+"t": "20:15",
+"h": "DJK SV RW Finthen VIII",
+"a": "TSV Ebersheim III",
+"r": null
+},
+{
+"d": "2027-02-11",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "TV Dienheim IV",
+"r": null
+},
+{
+"d": "2027-02-11",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": null
+},
+{
+"d": "2027-02-12",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "TGM Budenheim VII",
+"r": null
+},
+{
+"d": "2027-02-15",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "TGM Gonsenheim VI",
+"r": null
+},
+{
+"d": "2027-02-18",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "TTV Nierstein V",
+"r": null
+},
+{
+"d": "2027-02-19",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "DJK SV RW Finthen IX",
+"r": null
+},
+{
+"d": "2027-02-19",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": null
+},
+{
+"d": "2027-02-24",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "TTV Nierstein V",
+"r": null
+},
+{
+"d": "2027-02-25",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "Post SV Mainz II",
+"r": null
+},
+{
+"d": "2027-02-25",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "TGM Budenheim VII",
+"r": null
+},
+{
+"d": "2027-02-26",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "TSV Ebersheim III",
+"r": null
+},
+{
+"d": "2027-02-26",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "DJK SV RW Finthen VIII",
+"r": null
+},
+{
+"d": "2027-02-26",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "Mombacher TV VI",
+"r": null
+},
+{
+"d": "2027-02-26",
+"t": "20:30",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "SG Selzen-Köngernheim III",
+"r": null
+},
+{
+"d": "2027-03-01",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "Post SV Mainz II",
+"r": null
+},
+{
+"d": "2027-03-04",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "DJK SV RW Finthen IX",
+"r": null
+},
+{
+"d": "2027-03-05",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "TGM Gonsenheim VI",
+"r": null
+},
+{
+"d": "2027-03-05",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "Mombacher TV VI",
+"r": null
+},
+{
+"d": "2027-03-05",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "TV Dienheim IV",
+"r": null
+},
+{
+"d": "2027-03-10",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "SG Selzen-Köngernheim III",
+"r": null
+},
+{
+"d": "2027-03-10",
+"t": "20:00",
+"h": "DJK SV RW Finthen VIII",
+"a": "TGM Budenheim VII",
+"r": null
+},
+{
+"d": "2027-03-11",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": null
+},
+{
+"d": "2027-03-12",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "SG Selzen-Köngernheim III",
+"r": null
+},
+{
+"d": "2027-03-12",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "TSV Ebersheim III",
+"r": null
+},
+{
+"d": "2027-03-12",
+"t": "20:30",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "TGM Gonsenheim VI",
+"r": null
+},
+{
+"d": "2027-03-15",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": null
+},
+{
+"d": "2027-03-18",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "DJK SV RW Finthen VIII",
+"r": null
+},
+{
+"d": "2027-03-18",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "TV Dienheim IV",
+"r": null
+},
+{
+"d": "2027-03-19",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "TTV Nierstein V",
+"r": null
+},
+{
+"d": "2027-03-19",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": null
+},
+{
+"d": "2027-03-22",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": null
+},
+{
+"d": "2027-03-22",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "TGM Budenheim VII",
+"r": null
+},
+{
+"d": "2027-03-24",
+"t": "20:00",
+"h": "DJK SV RW Finthen VIII",
+"a": "TGM Gonsenheim VI",
+"r": null
+},
+{
+"d": "2027-03-25",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": null
+},
+{
+"d": "2027-03-25",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": null
+},
+{
+"d": "2027-04-01",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "TTV Nierstein V",
+"r": null
+},
+{
+"d": "2027-04-01",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "Mombacher TV VI",
+"r": null
+},
+{
+"d": "2027-04-01",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "TSV Ebersheim III",
+"r": null
+},
+{
+"d": "2027-04-02",
+"t": "19:30",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "DJK SV RW Finthen VIII",
+"r": null
+},
+{
+"d": "2027-04-02",
+"t": "20:15",
+"h": "TGM Budenheim VII",
+"a": "Post SV Mainz II",
+"r": null
+},
+{
+"d": "2027-04-02",
+"t": "20:30",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "TV Dienheim IV",
+"r": null
+},
+{
+"d": "2027-04-07",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "Mombacher TV VI",
+"r": null
+},
+{
+"d": "2027-04-07",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "TGM Budenheim VII",
+"r": null
+},
+{
+"d": "2027-04-08",
+"t": "19:15",
+"h": "Post SV Mainz II",
+"a": "TGM Gonsenheim VI",
+"r": null
+},
+{
+"d": "2027-04-09",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": null
+},
+{
+"d": "2027-04-09",
+"t": "19:45",
+"h": "TV Dienheim IV",
+"a": "DJK SV RW Finthen VIII",
+"r": null
+},
+{
+"d": "2027-04-12",
+"t": "19:30",
+"h": "Mombacher TV VI",
+"a": "DJK SV RW Finthen IX",
+"r": null
+},
+{
+"d": "2027-04-14",
+"t": "20:00",
+"h": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"a": "TV Dienheim IV",
+"r": null
+},
+{
+"d": "2027-04-14",
+"t": "20:15",
+"h": "DJK SV RW Finthen VIII",
+"a": "TTSG Sörgenloch/Zornheim X",
+"r": null
+},
+{
+"d": "2027-04-15",
+"t": "20:00",
+"h": "DJK SV RW Finthen IX",
+"a": "TGM Budenheim VII",
+"r": null
+},
+{
+"d": "2027-04-15",
+"t": "20:30",
+"h": "TGM Gonsenheim VI",
+"a": "SG Selzen-Köngernheim III",
+"r": null
+},
+{
+"d": "2027-04-16",
+"t": "19:30",
+"h": "TTV Nierstein V",
+"a": "Post SV Mainz II",
+"r": null
+},
+{
+"d": "2027-04-16",
+"t": "20:00",
+"h": "TSV Ebersheim III",
+"a": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"r": null
+},
+{
+"d": "2027-04-16",
+"t": "20:30",
+"h": "TTSG Sörgenloch/Zornheim X",
+"a": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"r": null
+}
+],
+"roster": {
+"BSV KMW Mainz/SVW Mainz (SG) (Z) III": [
+{
+"n": "Thorsten Ruppe",
+"q": 1552,
+"est": false,
+"st": "SPV"
+},
+{
+"n": "Heinz Schönig",
+"q": 1483,
+"est": false,
+"st": "SPV"
+},
+{
+"n": "Alwin Wagner",
+"q": 1245,
+"est": false,
+"st": ""
+},
+{
+"n": "Chanjoo Kim",
+"q": 1159,
+"est": false,
+"st": ""
+}
+],
+"Post SV Mainz II": [
+{
+"n": "Stefan Frankenberger",
+"q": 1487,
+"est": false,
+"st": "SPV,RES"
+},
+{
+"n": "Thomas Rigotti",
+"q": 1422,
+"est": false,
+"st": ""
+},
+{
+"n": "Uwe Simon",
+"q": 1377,
+"est": false,
+"st": ""
+},
+{
+"n": "Sebastian Benner",
+"q": 1326,
+"est": false,
+"st": ""
+},
+{
+"n": "Norbert Schneider",
+"q": 1285,
+"est": false,
+"st": ""
+},
+{
+"n": "Lukas Klüber",
+"q": 1273,
+"est": false,
+"st": ""
+},
+{
+"n": "Stefan Budian",
+"q": 1240,
+"est": false,
+"st": ""
+},
+{
+"n": "Norbert Renkel",
+"q": 1192,
+"est": false,
+"st": ""
+},
+{
+"n": "Fehmi Iran",
+"q": 1144,
+"est": false,
+"st": ""
+},
+{
+"n": "Martin Born",
+"q": 1131,
+"est": false,
+"st": ""
+},
+{
+"n": "Jonas Albert",
+"q": 1105,
+"est": false,
+"st": ""
+},
+{
+"n": "Daniel Horst",
+"q": 1101,
+"est": false,
+"st": ""
+},
+{
+"n": "Ngoc-Chau Luong",
+"q": 1154,
+"est": true,
+"st": ""
+},
+{
+"n": "Joachim Bach",
+"q": 1097,
+"est": false,
+"st": ""
+},
+{
+"n": "Nils Donwen",
+"q": 1087,
+"est": false,
+"st": ""
+},
+{
+"n": "Roman Henn",
+"q": 1068,
+"est": false,
+"st": ""
+},
+{
+"n": "Eugen Fröhlich",
+"q": 936,
+"est": false,
+"st": ""
+}
+],
+"TTV Nierstein V": [
+{
+"n": "Arian Wölfle",
+"q": 1306,
+"est": false,
+"st": ""
+},
+{
+"n": "Philipp Leki",
+"q": 1195,
+"est": false,
+"st": "SBEM"
+},
+{
+"n": "Jürgen Friedrich",
+"q": 1225,
+"est": false,
+"st": ""
+},
+{
+"n": "Sven Landua",
+"q": 1169,
+"est": false,
+"st": ""
+}
+],
+"TSV Ebersheim III": [
+{
+"n": "Jonas Ballowitz",
+"q": 1235,
+"est": false,
+"st": ""
+},
+{
+"n": "Daniel Wachtlin",
+"q": 1224,
+"est": false,
+"st": ""
+},
+{
+"n": "Ömer Gülsever",
+"q": 1240,
+"est": false,
+"st": ""
+},
+{
+"n": "Clemens Emrich",
+"q": 1232,
+"est": false,
+"st": ""
+}
+],
+"DJK SV RW Finthen VIII": [
+{
+"n": "Werner Heck",
+"q": 1484,
+"est": false,
+"st": "RES"
+},
+{
+"n": "Martin Stollenwerk",
+"q": 1479,
+"est": false,
+"st": "RES"
+},
+{
+"n": "Tina Holzer",
+"q": 1470,
+"est": false,
+"st": ""
+},
+{
+"n": "Markus Estenfeld",
+"q": 1401,
+"est": false,
+"st": ""
+},
+{
+"n": "Leo di Salvo",
+"q": 1381,
+"est": false,
+"st": ""
+},
+{
+"n": "Felix Hördt",
+"q": 1347,
+"est": false,
+"st": "RES"
+},
+{
+"n": "Moritz Brüggemann",
+"q": 1351,
+"est": false,
+"st": ""
+},
+{
+"n": "Anke Müller",
+"q": 1353,
+"est": false,
+"st": ""
+},
+{
+"n": "Hans-Joachim Gally",
+"q": 1336,
+"est": false,
+"st": ""
+}
+],
+"TGM Gonsenheim VI": [
+{
+"n": "Robert Altenkirch",
+"q": 1360,
+"est": false,
+"st": "SPV"
+},
+{
+"n": "Thomas Lipp",
+"q": 1204,
+"est": false,
+"st": ""
+},
+{
+"n": "Xiaohong Yang",
+"q": 1196,
+"est": false,
+"st": ""
+},
+{
+"n": "Dieter Kropp",
+"q": 1192,
+"est": false,
+"st": ""
+},
+{
+"n": "Keyvan Dehghan",
+"q": 1150,
+"est": false,
+"st": ""
+},
+{
+"n": "Martin Sassenberg",
+"q": 1131,
+"est": false,
+"st": ""
+},
+{
+"n": "Gerhard Dietz",
+"q": 1103,
+"est": false,
+"st": ""
+}
+],
+"SG Selzen-Köngernheim III": [
+{
+"n": "Karl Heinz Daub",
+"q": 1243,
+"est": false,
+"st": ""
+},
+{
+"n": "Rolf Schüler",
+"q": 1175,
+"est": false,
+"st": ""
+},
+{
+"n": "Martin Hock",
+"q": 1205,
+"est": false,
+"st": ""
+},
+{
+"n": "Rolf-Dieter Müller",
+"q": 1177,
+"est": false,
+"st": ""
+}
+],
+"TV Dienheim IV": [
+{
+"n": "Daniel Behrendt",
+"q": 1360,
+"est": false,
+"st": "RES"
+},
+{
+"n": "Stefan Metzler",
+"q": 1334,
+"est": false,
+"st": ""
+},
+{
+"n": "Reiner Ruppert",
+"q": 1315,
+"est": false,
+"st": ""
+},
+{
+"n": "Michael Knobbe",
+"q": 1313,
+"est": false,
+"st": ""
+},
+{
+"n": "Dominik Remers",
+"q": 1197,
+"est": false,
+"st": ""
+},
+{
+"n": "Hartmut Nehme",
+"q": 1193,
+"est": false,
+"st": ""
+},
+{
+"n": "Paolo Brozzi",
+"q": 1190,
+"est": false,
+"st": ""
+},
+{
+"n": "Torsten Hartmann",
+"q": 1189,
+"est": true,
+"st": ""
+},
+{
+"n": "Till Rupprecht",
+"q": 1149,
+"est": false,
+"st": ""
+},
+{
+"n": "Carsten Kerkhoff",
+"q": 1144,
+"est": false,
+"st": ""
+},
+{
+"n": "Andreas Biermann",
+"q": 1143,
+"est": false,
+"st": ""
+},
+{
+"n": "Maik Teuber",
+"q": 1142,
+"est": false,
+"st": ""
+},
+{
+"n": "Friedhelm Mauer",
+"q": 1141,
+"est": false,
+"st": ""
+},
+{
+"n": "Daniel Hoffmann",
+"q": 1136,
+"est": false,
+"st": ""
+},
+{
+"n": "Paras Bhalla",
+"q": 1126,
+"est": false,
+"st": ""
+},
+{
+"n": "Katrin Bhalla-Müller",
+"q": 1118,
+"est": true,
+"st": ""
+},
+{
+"n": "Alex Steinfurth",
+"q": 1061,
+"est": false,
+"st": ""
+},
+{
+"n": "Michael Zimmermann",
+"q": 1092,
+"est": true,
+"st": ""
+},
+{
+"n": "Erik Lampmann",
+"q": 1068,
+"est": true,
+"st": ""
+},
+{
+"n": "Carmen Ladiges-Klügel",
+"q": 1030,
+"est": false,
+"st": ""
+},
+{
+"n": "Simon Ahäuser",
+"q": 985,
+"est": true,
+"st": ""
+},
+{
+"n": "Emely Sali-Oglou",
+"q": 787,
+"est": false,
+"st": ""
+},
+{
+"n": "Harry Windmeißer",
+"q": null,
+"est": false,
+"st": ""
+}
+],
+"TTSG Sörgenloch/Zornheim X": [
+{
+"n": "Christian Schmitz",
+"q": 1255,
+"est": false,
+"st": ""
+},
+{
+"n": "Jörg Dillenburger",
+"q": 1244,
+"est": false,
+"st": ""
+},
+{
+"n": "Isabella Meyna",
+"q": 1134,
+"est": false,
+"st": ""
+},
+{
+"n": "Norbert Breitenstein",
+"q": 1149,
+"est": false,
+"st": ""
+},
+{
+"n": "Johannes Gilles",
+"q": 1089,
+"est": false,
+"st": ""
+},
+{
+"n": "Fred Müller",
+"q": 1138,
+"est": false,
+"st": ""
+},
+{
+"n": "Lucia Meyna",
+"q": 1070,
+"est": false,
+"st": ""
+},
+{
+"n": "Wangelis Seleskidis",
+"q": 1104,
+"est": false,
+"st": ""
+},
+{
+"n": "Marc Völlinger",
+"q": 1096,
+"est": true,
+"st": ""
+},
+{
+"n": "Britta Chaudier",
+"q": 1053,
+"est": false,
+"st": ""
+},
+{
+"n": "Monika Hoth-Weber",
+"q": 1047,
+"est": false,
+"st": ""
+},
+{
+"n": "Joshua Finn Baltes",
+"q": 1077,
+"est": false,
+"st": ""
+},
+{
+"n": "Marie Beißmann",
+"q": 1043,
+"est": false,
+"st": ""
+},
+{
+"n": "Anica Steyer",
+"q": 1030,
+"est": false,
+"st": ""
+},
+{
+"n": "Ludwig Schirmer",
+"q": 944,
+"est": false,
+"st": ""
+},
+{
+"n": "Maja Schubert",
+"q": 853,
+"est": false,
+"st": ""
+},
+{
+"n": "Andreas Nick",
+"q": null
+},
+{
+"n": "Dirk Oppmann",
+"q": null
+},
+{
+"n": "Steven Leonhard",
+"q": null
+},
+{
+"n": "Manuel Meyna",
+"q": null
+},
+{
+"n": "Sophia Meyna",
+"q": null
+},
+{
+"n": "Karsten Stahl",
+"q": null
+},
+{
+"n": "Arndt Weinmann",
+"q": null
+},
+{
+"n": "Kerstin Völlinger",
+"q": null
+},
+{
+"n": "Marija Brisevac",
+"q": null
+}
+],
+"DJK SV RW Finthen IX": [
+{
+"n": "Thomas Binnefeld",
+"q": 1301,
+"est": false,
+"st": ""
+},
+{
+"n": "Thomas Vehling",
+"q": 1336,
+"est": false,
+"st": ""
+},
+{
+"n": "Alexander Binnefeld",
+"q": 1303,
+"est": false,
+"st": "RES"
+},
+{
+"n": "Alexander Pinus",
+"q": 1318,
+"est": false,
+"st": ""
+},
+{
+"n": "Timo Hördt",
+"q": 1299,
+"est": false,
+"st": "RES"
+},
+{
+"n": "Daniel Hördt",
+"q": 1300,
+"est": false,
+"st": ""
+}
+],
+"TGM Budenheim VII": [
+{
+"n": "Stefan Kutzera",
+"q": 1333,
+"est": false,
+"st": "RES"
+},
+{
+"n": "Jonas Korfmann",
+"q": 1231,
+"est": false,
+"st": ""
+},
+{
+"n": "Franz Kandzia",
+"q": 1184,
+"est": false,
+"st": ""
+},
+{
+"n": "Marc Schunk",
+"q": 1182,
+"est": false,
+"st": ""
+},
+{
+"n": "Kai Hirschmann",
+"q": 1118,
+"est": false,
+"st": ""
+}
+],
+"Mombacher TV VI": [
+{
+"n": "Lukas Heininger",
+"q": 1180,
+"est": false,
+"st": ""
+},
+{
+"n": "Stijepan Sliskovic",
+"q": 1136,
+"est": false,
+"st": ""
+},
+{
+"n": "Winfried Beckhaus",
+"q": 1116,
+"est": false,
+"st": ""
+},
+{
+"n": "Jens Müller",
+"q": 1105,
+"est": false,
+"st": ""
+},
+{
+"n": "Niklas Nobis",
+"q": 1085,
+"est": false,
+"st": ""
+},
+{
+"n": "Mike Saebel",
+"q": 1082,
+"est": true,
+"st": ""
+},
+{
+"n": "Detlef Schmelzer",
+"q": 1052,
+"est": false,
+"st": ""
+},
+{
+"n": "Tim Frederik Beran",
+"q": null,
+"est": false,
+"st": ""
+},
+{
+"n": "Sabrina Krost",
+"q": 972,
+"est": false,
+"st": ""
+},
+{
+"n": "Steffen Weidmann",
+"q": null,
+"est": false,
+"st": ""
+}
+],
+"BSV KMW Mainz/SVW Mainz (SG) IV": [
+{
+"n": "Dongsoo Kim",
+"q": null,
+"est": false,
+"st": ""
+},
+{
+"n": "Yunus Yilmaz",
+"q": 1201,
+"est": false,
+"st": ""
+},
+{
+"n": "Franz-Peter Grätz",
+"q": 1166,
+"est": false,
+"st": ""
+},
+{
+"n": "Wolfgang Steinmetz",
+"q": 1144,
+"est": false,
+"st": ""
+},
+{
+"n": "Werner Böhmer",
+"q": 1168,
+"est": false,
+"st": ""
+},
+{
+"n": "Matthias Groß",
+"q": 1129,
+"est": false,
+"st": ""
+},
+{
+"n": "Joachim Wolf",
+"q": 1097,
+"est": false,
+"st": ""
+},
+{
+"n": "Martin Gebhard",
+"q": 1095,
+"est": false,
+"st": ""
+},
+{
+"n": "Anh Tu Tran",
+"q": 923,
+"est": false,
+"st": ""
+},
+{
+"n": "Henri King",
+"q": 828,
+"est": false,
+"st": ""
+},
+{
+"n": "Narek Sarukian",
+"q": 766,
+"est": false,
+"st": ""
+}
+]
+},
+"rosterNote": "Q-TTR Stand 11.05.2026 (Mannschaftsmeldung). * = geschätzter Wert."
+},
+"kk2": {
+"name": "2. Kreisklasse Gruppe A",
+"short": "2. KK A",
+"group": 518373,
+"myTeam": "Mombacher TV V",
+"teamId": 3082086,
+"url": "https://www.mytischtennis.de/click-tt/RTTVR/26--27/ligen/2._Kreisklasse_Gr._A/gruppe/518373/tabelle/gesamt",
+"table": [
+{
+"team": "Mombacher TV III",
+"s": 8,
+"u": 1,
+"n": 0,
+"sp": "65:25",
+"p": "17:1",
+"pp": 17,
+"mark": "up"
+},
+{
+"team": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"s": 7,
+"u": 2,
+"n": 0,
+"sp": "68:22",
+"p": "16:2",
+"pp": 16,
+"mark": "up"
+},
+{
+"team": "TSV Schott Mainz III",
+"s": 7,
+"u": 1,
+"n": 1,
+"sp": "62:28",
+"p": "15:3",
+"pp": 15,
+"mark": ""
+},
+{
+"team": "DJK Moguntia Bretzenheim II",
+"s": 5,
+"u": 1,
+"n": 3,
+"sp": "49:41",
+"p": "11:7",
+"pp": 11,
+"mark": ""
+},
+{
+"team": "RSV Klein-Winternheim VIII",
+"s": 4,
+"u": 2,
+"n": 3,
+"sp": "50:40",
+"p": "10:8",
+"pp": 10,
+"mark": ""
+},
+{
+"team": "TGM Budenheim VI",
+"s": 2,
+"u": 2,
+"n": 5,
+"sp": "46:44",
+"p": "6:12",
+"pp": 6,
+"mark": ""
+},
+{
+"team": "SG TT Laubenheim III",
+"s": 2,
+"u": 2,
+"n": 5,
+"sp": "38:52",
+"p": "6:12",
+"pp": 6,
+"mark": ""
+},
+{
+"team": "TGM Gonsenheim V",
+"s": 1,
+"u": 3,
+"n": 5,
+"sp": "31:59",
+"p": "5:13",
+"pp": 5,
+"mark": ""
+},
+{
+"team": "Mombacher TV V",
+"s": 1,
+"u": 2,
+"n": 6,
+"sp": "30:60",
+"p": "4:14",
+"pp": 4,
+"mark": ""
+},
+{
+"team": "TTC Nieder-Olm III",
+"s": 0,
+"u": 0,
+"n": 9,
+"sp": "11:79",
+"p": "0:18",
+"pp": 0,
+"mark": "down"
+}
+],
+"games": [
+{
+"d": "2026-08-21",
+"t": "20:00",
+"h": "Mombacher TV III",
+"a": "Mombacher TV V",
+"r": "6:4"
+},
+{
+"d": "2026-08-30",
+"t": "10:30",
+"h": "TGM Gonsenheim V",
+"a": "SG TT Laubenheim III",
+"r": "5:5"
+},
+{
+"d": "2026-09-01",
+"t": "20:15",
+"h": "RSV Klein-Winternheim VIII",
+"a": "TTC Nieder-Olm III",
+"r": "10:0"
+},
+{
+"d": "2026-09-07",
+"t": "20:00",
+"h": "SG TT Laubenheim III",
+"a": "DJK Moguntia Bretzenheim II",
+"r": "1:9"
+},
+{
+"d": "2026-09-08",
+"t": "20:15",
+"h": "RSV Klein-Winternheim VIII",
+"a": "Mombacher TV III",
+"r": "4:6"
+},
+{
+"d": "2026-09-11",
+"t": "19:30",
+"h": "TSV Schott Mainz III",
+"a": "TTC Nieder-Olm III",
+"r": "8:2"
+},
+{
+"d": "2026-09-11",
+"t": "20:15",
+"h": "TGM Budenheim VI",
+"a": "Mombacher TV V",
+"r": "5:5"
+},
+{
+"d": "2026-09-13",
+"t": "10:30",
+"h": "TGM Gonsenheim V",
+"a": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"r": "3:7"
+},
+{
+"d": "2026-09-15",
+"t": "20:00",
+"h": "DJK Moguntia Bretzenheim II",
+"a": "RSV Klein-Winternheim VIII",
+"r": "5:5"
+},
+{
+"d": "2026-09-18",
+"t": "20:00",
+"h": "Mombacher TV III",
+"a": "TGM Gonsenheim V",
+"r": "9:1"
+},
+{
+"d": "2026-09-21",
+"t": "19:30",
+"h": "Mombacher TV V",
+"a": "TTC Nieder-Olm III",
+"r": "9:1"
+},
+{
+"d": "2026-09-21",
+"t": "20:00",
+"h": "SG TT Laubenheim III",
+"a": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"r": "1:9"
+},
+{
+"d": "2026-09-25",
+"t": "20:15",
+"h": "TGM Budenheim VI",
+"a": "DJK Moguntia Bretzenheim II",
+"r": "4:6"
+},
+{
+"d": "2026-09-28",
+"t": "20:00",
+"h": "Mombacher TV III",
+"a": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"r": "5:5"
+},
+{
+"d": "2026-09-29",
+"t": "20:15",
+"h": "RSV Klein-Winternheim VIII",
+"a": "TGM Budenheim VI",
+"r": "6:4"
+},
+{
+"d": "2026-10-02",
+"t": "19:30",
+"h": "TSV Schott Mainz III",
+"a": "Mombacher TV V",
+"r": "7:3"
+},
+{
+"d": "2026-10-04",
+"t": "10:30",
+"h": "TGM Gonsenheim V",
+"a": "TTC Nieder-Olm III",
+"r": "7:3"
+},
+{
+"d": "2026-10-06",
+"t": "20:00",
+"h": "DJK Moguntia Bretzenheim II",
+"a": "TSV Schott Mainz III",
+"r": "2:8"
+},
+{
+"d": "2026-10-11",
+"t": "10:30",
+"h": "TGM Gonsenheim V",
+"a": "DJK Moguntia Bretzenheim II",
+"r": "1:9"
+},
+{
+"d": "2026-10-16",
+"t": "20:00",
+"h": "Mombacher TV III",
+"a": "SG TT Laubenheim III",
+"r": "7:3"
+},
+{
+"d": "2026-10-19",
+"t": "19:30",
+"h": "Mombacher TV V",
+"a": "RSV Klein-Winternheim VIII",
+"r": "1:9"
+},
+{
+"d": "2026-10-20",
+"t": "20:00",
+"h": "DJK Moguntia Bretzenheim II",
+"a": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"r": "3:7"
+},
+{
+"d": "2026-10-23",
+"t": "19:30",
+"h": "TSV Schott Mainz III",
+"a": "SG TT Laubenheim III",
+"r": "7:3"
+},
+{
+"d": "2026-10-23",
+"t": "20:15",
+"h": "TGM Budenheim VI",
+"a": "TGM Gonsenheim V",
+"r": "5:5"
+},
+{
+"d": "2026-10-27",
+"t": "20:15",
+"h": "RSV Klein-Winternheim VIII",
+"a": "TGM Gonsenheim V",
+"r": "7:3"
+},
+{
+"d": "2026-10-28",
+"t": "20:30",
+"h": "Mombacher TV III",
+"a": "TSV Schott Mainz III",
+"r": "6:4"
+},
+{
+"d": "2026-10-29",
+"t": "20:00",
+"h": "TTC Nieder-Olm III",
+"a": "TGM Budenheim VI",
+"r": "1:9"
+},
+{
+"d": "2026-11-02",
+"t": "20:20",
+"h": "SG TT Laubenheim III",
+"a": "Mombacher TV V",
+"r": "9:1"
+},
+{
+"d": "2026-11-04",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "RSV Klein-Winternheim VIII",
+"r": "9:1"
+},
+{
+"d": "2026-11-05",
+"t": "20:00",
+"h": "TTC Nieder-Olm III",
+"a": "SG TT Laubenheim III",
+"r": "0:10"
+},
+{
+"d": "2026-11-11",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "TSV Schott Mainz III",
+"r": "5:5"
+},
+{
+"d": "2026-11-12",
+"t": "20:00",
+"h": "TTC Nieder-Olm III",
+"a": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"r": "0:10"
+},
+{
+"d": "2026-11-13",
+"t": "19:30",
+"h": "TSV Schott Mainz III",
+"a": "TGM Budenheim VI",
+"r": "7:3"
+},
+{
+"d": "2026-11-16",
+"t": "19:30",
+"h": "Mombacher TV V",
+"a": "TGM Gonsenheim V",
+"r": "5:5"
+},
+{
+"d": "2026-11-17",
+"t": "20:00",
+"h": "DJK Moguntia Bretzenheim II",
+"a": "Mombacher TV III",
+"r": "1:9"
+},
+{
+"d": "2026-11-17",
+"t": "20:15",
+"h": "RSV Klein-Winternheim VIII",
+"a": "TSV Schott Mainz III",
+"r": "3:7"
+},
+{
+"d": "2026-11-20",
+"t": "20:15",
+"h": "TGM Budenheim VI",
+"a": "SG TT Laubenheim III",
+"r": "9:1"
+},
+{
+"d": "2026-11-24",
+"t": "20:00",
+"h": "DJK Moguntia Bretzenheim II",
+"a": "Mombacher TV V",
+"r": "8:2"
+},
+{
+"d": "2026-11-25",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "TGM Budenheim VI",
+"r": "6:4"
+},
+{
+"d": "2026-11-27",
+"t": "20:00",
+"h": "Mombacher TV III",
+"a": "TTC Nieder-Olm III",
+"r": "10:0"
+},
+{
+"d": "2026-11-30",
+"t": "19:30",
+"h": "Mombacher TV V",
+"a": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"r": "0:10"
+},
+{
+"d": "2026-11-30",
+"t": "19:30",
+"h": "TSV Schott Mainz III",
+"a": "TGM Gonsenheim V",
+"r": "9:1"
+},
+{
+"d": "2026-11-30",
+"t": "20:10",
+"h": "SG TT Laubenheim III",
+"a": "RSV Klein-Winternheim VIII",
+"r": "5:5"
+},
+{
+"d": "2026-12-03",
+"t": "20:00",
+"h": "TTC Nieder-Olm III",
+"a": "DJK Moguntia Bretzenheim II",
+"r": "4:6"
+},
+{
+"d": "2026-12-04",
+"t": "20:15",
+"h": "TGM Budenheim VI",
+"a": "Mombacher TV III",
+"r": "3:7"
+},
+{
+"d": "2027-01-10",
+"t": "10:30",
+"h": "TGM Gonsenheim V",
+"a": "TGM Budenheim VI",
+"r": null
+},
+{
+"d": "2027-01-14",
+"t": "20:30",
+"h": "TGM Gonsenheim V",
+"a": "TSV Schott Mainz III",
+"r": null
+},
+{
+"d": "2027-01-18",
+"t": "19:30",
+"h": "Mombacher TV V",
+"a": "Mombacher TV III",
+"r": null
+},
+{
+"d": "2027-01-18",
+"t": "20:00",
+"h": "SG TT Laubenheim III",
+"a": "TGM Budenheim VI",
+"r": null
+},
+{
+"d": "2027-01-19",
+"t": "20:00",
+"h": "DJK Moguntia Bretzenheim II",
+"a": "TGM Gonsenheim V",
+"r": null
+},
+{
+"d": "2027-01-21",
+"t": "20:00",
+"h": "TTC Nieder-Olm III",
+"a": "RSV Klein-Winternheim VIII",
+"r": null
+},
+{
+"d": "2027-01-27",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "Mombacher TV V",
+"r": null
+},
+{
+"d": "2027-01-29",
+"t": "19:30",
+"h": "TSV Schott Mainz III",
+"a": "DJK Moguntia Bretzenheim II",
+"r": null
+},
+{
+"d": "2027-01-29",
+"t": "20:00",
+"h": "Mombacher TV III",
+"a": "RSV Klein-Winternheim VIII",
+"r": null
+},
+{
+"d": "2027-01-29",
+"t": "20:15",
+"h": "TGM Budenheim VI",
+"a": "TTC Nieder-Olm III",
+"r": null
+},
+{
+"d": "2027-02-01",
+"t": "19:30",
+"h": "Mombacher TV III",
+"a": "DJK Moguntia Bretzenheim II",
+"r": null
+},
+{
+"d": "2027-02-01",
+"t": "19:30",
+"h": "Mombacher TV V",
+"a": "SG TT Laubenheim III",
+"r": null
+},
+{
+"d": "2027-02-03",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "TTC Nieder-Olm III",
+"r": null
+},
+{
+"d": "2027-02-09",
+"t": "20:00",
+"h": "DJK Moguntia Bretzenheim II",
+"a": "SG TT Laubenheim III",
+"r": null
+},
+{
+"d": "2027-02-11",
+"t": "20:00",
+"h": "TTC Nieder-Olm III",
+"a": "Mombacher TV III",
+"r": null
+},
+{
+"d": "2027-02-14",
+"t": "10:30",
+"h": "TGM Gonsenheim V",
+"a": "Mombacher TV V",
+"r": null
+},
+{
+"d": "2027-02-15",
+"t": "20:00",
+"h": "SG TT Laubenheim III",
+"a": "Mombacher TV III",
+"r": null
+},
+{
+"d": "2027-02-16",
+"t": "20:15",
+"h": "RSV Klein-Winternheim VIII",
+"a": "DJK Moguntia Bretzenheim II",
+"r": null
+},
+{
+"d": "2027-02-18",
+"t": "20:00",
+"h": "TTC Nieder-Olm III",
+"a": "TSV Schott Mainz III",
+"r": null
+},
+{
+"d": "2027-02-22",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "Mombacher TV III",
+"r": null
+},
+{
+"d": "2027-02-22",
+"t": "19:30",
+"h": "Mombacher TV V",
+"a": "DJK Moguntia Bretzenheim II",
+"r": null
+},
+{
+"d": "2027-02-22",
+"t": "20:00",
+"h": "SG TT Laubenheim III",
+"a": "TTC Nieder-Olm III",
+"r": null
+},
+{
+"d": "2027-02-23",
+"t": "20:15",
+"h": "RSV Klein-Winternheim VIII",
+"a": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"r": null
+},
+{
+"d": "2027-02-26",
+"t": "20:15",
+"h": "TGM Budenheim VI",
+"a": "TSV Schott Mainz III",
+"r": null
+},
+{
+"d": "2027-03-02",
+"t": "20:00",
+"h": "DJK Moguntia Bretzenheim II",
+"a": "TGM Budenheim VI",
+"r": null
+},
+{
+"d": "2027-03-02",
+"t": "20:15",
+"h": "RSV Klein-Winternheim VIII",
+"a": "SG TT Laubenheim III",
+"r": null
+},
+{
+"d": "2027-03-04",
+"t": "20:00",
+"h": "TTC Nieder-Olm III",
+"a": "Mombacher TV V",
+"r": null
+},
+{
+"d": "2027-03-05",
+"t": "19:30",
+"h": "TSV Schott Mainz III",
+"a": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"r": null
+},
+{
+"d": "2027-03-08",
+"t": "20:00",
+"h": "SG TT Laubenheim III",
+"a": "TSV Schott Mainz III",
+"r": null
+},
+{
+"d": "2027-03-11",
+"t": "20:00",
+"h": "TTC Nieder-Olm III",
+"a": "TGM Gonsenheim V",
+"r": null
+},
+{
+"d": "2027-03-12",
+"t": "20:15",
+"h": "TGM Budenheim VI",
+"a": "RSV Klein-Winternheim VIII",
+"r": null
+},
+{
+"d": "2027-03-17",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "DJK Moguntia Bretzenheim II",
+"r": null
+},
+{
+"d": "2027-03-19",
+"t": "19:30",
+"h": "TSV Schott Mainz III",
+"a": "RSV Klein-Winternheim VIII",
+"r": null
+},
+{
+"d": "2027-03-19",
+"t": "20:00",
+"h": "Mombacher TV V",
+"a": "TGM Budenheim VI",
+"r": null
+},
+{
+"d": "2027-03-21",
+"t": "10:30",
+"h": "TGM Gonsenheim V",
+"a": "Mombacher TV III",
+"r": null
+},
+{
+"d": "2027-03-31",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "TGM Gonsenheim V",
+"r": null
+},
+{
+"d": "2027-04-02",
+"t": "19:30",
+"h": "TSV Schott Mainz III",
+"a": "Mombacher TV III",
+"r": null
+},
+{
+"d": "2027-04-05",
+"t": "20:00",
+"h": "SG TT Laubenheim III",
+"a": "TGM Gonsenheim V",
+"r": null
+},
+{
+"d": "2027-04-06",
+"t": "20:15",
+"h": "RSV Klein-Winternheim VIII",
+"a": "Mombacher TV V",
+"r": null
+},
+{
+"d": "2027-04-09",
+"t": "20:15",
+"h": "TGM Budenheim VI",
+"a": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"r": null
+},
+{
+"d": "2027-04-13",
+"t": "20:00",
+"h": "DJK Moguntia Bretzenheim II",
+"a": "TTC Nieder-Olm III",
+"r": null
+},
+{
+"d": "2027-04-14",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "SG TT Laubenheim III",
+"r": null
+},
+{
+"d": "2027-04-16",
+"t": "20:00",
+"h": "Mombacher TV III",
+"a": "TGM Budenheim VI",
+"r": null
+},
+{
+"d": "2027-04-16",
+"t": "20:00",
+"h": "Mombacher TV V",
+"a": "TSV Schott Mainz III",
+"r": null
+},
+{
+"d": "2027-04-18",
+"t": "10:30",
+"h": "TGM Gonsenheim V",
+"a": "RSV Klein-Winternheim VIII",
+"r": null
+}
+]
+}
+},
+"tim": {
+"name": "Tim Frederik Beran",
+"club": "Mombacher TV",
+"ttr": 1234,
+"qttr": 1158,
+"pid": "P16D97A827",
+"profile": "https://www.mytischtennis.de/click-tt/spieler/P16D97A827/spielerportrait",
+"teams": [
+"kk3",
+"kk2"
+],
+"singles": [
+{
+"d": "2026-09-14",
+"lg": "kk3",
+"team": "TGM Budenheim VII",
+"pos": "4-3",
+"opp": "Markus König",
+"sets": [
+[
+7,
+11
+],
+[
+11,
+8
+],
+[
+11,
+8
+],
+[
+16,
+14
+]
+],
+"oq": null,
+"win": true,
+"pid": "P14917D823",
+"ottr": null
+},
+{
+"d": "2026-09-14",
+"lg": "kk3",
+"team": "TGM Budenheim VII",
+"pos": "4-4",
+"opp": "Dana Vogt",
+"sets": [
+[
+11,
+3
+],
+[
+11,
+5
+],
+[
+11,
+8
+]
+],
+"oq": null,
+"win": true,
+"pid": "P15A9AF823",
+"ottr": null
+},
+{
+"d": "2026-09-17",
+"lg": "kk3",
+"team": "TGM Gonsenheim VI",
+"pos": "3-4",
+"opp": "Christoph Lipp",
+"sets": [
+[
+11,
+8
+],
+[
+9,
+11
+],
+[
+11,
+8
+],
+[
+11,
+8
+]
+],
+"oq": null,
+"win": true,
+"pid": "PC4F8A020",
+"ottr": null
+},
+{
+"d": "2026-09-17",
+"lg": "kk3",
+"team": "TGM Gonsenheim VI",
+"pos": "4-4",
+"opp": "Roger Becker",
+"sets": [
+[
+11,
+8
+],
+[
+9,
+11
+],
+[
+11,
+4
+],
+[
+11,
+7
+]
+],
+"oq": null,
+"win": true,
+"pid": "PE5D6A825",
+"ottr": null
+},
+{
+"d": "2026-09-21",
+"lg": "kk2",
+"team": "TTC Nieder-Olm III",
+"pos": "4-3",
+"opp": "Valentin Fröhlich",
+"sets": [
+[
+11,
+5
+],
+[
+11,
+6
+],
+[
+11,
+9
+]
+],
+"oq": null,
+"win": true,
+"pid": "PA376D021",
+"ottr": null
+},
+{
+"d": "2026-09-21",
+"lg": "kk2",
+"team": "TTC Nieder-Olm III",
+"pos": "4-4",
+"opp": "Jürgen Griesbach",
+"sets": [
+[
+7,
+11
+],
+[
+11,
+7
+],
+[
+11,
+7
+],
+[
+11,
+4
+]
+],
+"oq": null,
+"win": true,
+"pid": "PA37AE81D",
+"ottr": null
+},
+{
+"d": "2026-09-28",
+"lg": "kk3",
+"team": "SG Selzen-Köngernheim III",
+"pos": "4-3",
+"opp": "Holger Fuhrmann",
+"sets": [
+[
+11,
+8
+],
+[
+11,
+9
+],
+[
+6,
+11
+],
+[
+8,
+11
+],
+[
+11,
+7
+]
+],
+"oq": null,
+"win": true,
+"pid": "PA3BD781A",
+"ottr": null
+},
+{
+"d": "2026-09-28",
+"lg": "kk3",
+"team": "SG Selzen-Köngernheim III",
+"pos": "4-4",
+"opp": "Jochen Adler",
+"sets": [
+[
+14,
+16
+],
+[
+11,
+8
+],
+[
+11,
+6
+],
+[
+11,
+8
+]
+],
+"oq": null,
+"win": true,
+"pid": "P17216D015",
+"ottr": null
+},
+{
+"d": "2026-10-02",
+"lg": "kk2",
+"team": "TSV Schott Mainz III",
+"pos": "3-4",
+"opp": "Jürgen Hammel",
+"sets": [
+[
+9,
+11
+],
+[
+11,
+6
+],
+[
+3,
+11
+],
+[
+2,
+11
+]
+],
+"oq": null,
+"win": false,
+"pid": "PA375B018",
+"ottr": null
+},
+{
+"d": "2026-10-02",
+"lg": "kk2",
+"team": "TSV Schott Mainz III",
+"pos": "4-4",
+"opp": "Thorsten Becker",
+"sets": [
+[
+7,
+11
+],
+[
+4,
+11
+],
+[
+11,
+9
+],
+[
+11,
+4
+],
+[
+11,
+8
+]
+],
+"oq": null,
+"win": true,
+"pid": "P620F5815",
+"ottr": null
+},
+{
+"d": "2026-10-26",
+"lg": "kk3",
+"team": "DJK SV RW Finthen VIII",
+"pos": "4-3",
+"opp": "Frido Roth",
+"sets": [
+[
+12,
+14
+],
+[
+6,
+11
+],
+[
+4,
+11
+]
+],
+"oq": null,
+"win": false,
+"pid": "P917CA01E",
+"ottr": null
+},
+{
+"d": "2026-10-26",
+"lg": "kk3",
+"team": "DJK SV RW Finthen VIII",
+"pos": "4-4",
+"opp": "Reiner Wagner",
+"sets": [
+[
+11,
+6
+],
+[
+7,
+11
+],
+[
+11,
+8
+],
+[
+2,
+11
+],
+[
+9,
+11
+]
+],
+"oq": null,
+"win": false,
+"pid": "P917CE01D",
+"ottr": null
+},
+{
+"d": "2026-11-19",
+"lg": "kk3",
+"team": "Post SV Mainz II",
+"pos": "3-3",
+"opp": "Fehmi Iran",
+"sets": [
+[
+5,
+11
+],
+[
+4,
+11
+],
+[
+5,
+11
+]
+],
+"oq": 1144,
+"win": false,
+"pid": "P129544017",
+"ottr": null
+},
+{
+"d": "2026-11-19",
+"lg": "kk3",
+"team": "Post SV Mainz II",
+"pos": "4-3",
+"opp": "Martin Born",
+"sets": [
+[
+7,
+11
+],
+[
+12,
+14
+],
+[
+14,
+12
+],
+[
+7,
+11
+]
+],
+"oq": 1131,
+"win": false,
+"pid": "P142E97020",
+"ottr": null
+},
+{
+"d": "2026-11-23",
+"lg": "kk3",
+"team": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"pos": "3-3",
+"opp": "Wolfgang Steinmetz",
+"sets": [
+[
+11,
+5
+],
+[
+9,
+11
+],
+[
+9,
+11
+],
+[
+11,
+2
+],
+[
+7,
+11
+]
+],
+"oq": 1144,
+"win": false,
+"pid": "PA3A8181A",
+"ottr": null
+},
+{
+"d": "2026-11-23",
+"lg": "kk3",
+"team": "BSV KMW Mainz/SVW Mainz (SG) (Z) III",
+"pos": "3-4",
+"opp": "Joachim Wolf",
+"sets": [
+[
+5,
+11
+],
+[
+11,
+3
+],
+[
+11,
+4
+],
+[
+11,
+7
+]
+],
+"oq": 1097,
+"win": true,
+"pid": "PA3A7A014",
+"ottr": null
+},
+{
+"d": "2026-11-30",
+"lg": "kk2",
+"team": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"pos": "4-3",
+"opp": "Mathias Bastian",
+"sets": [
+[
+5,
+11
+],
+[
+4,
+11
+],
+[
+4,
+11
+]
+],
+"oq": null,
+"win": false,
+"pid": "PC2C9F81D",
+"ottr": null
+},
+{
+"d": "2026-11-30",
+"lg": "kk2",
+"team": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"pos": "4-4",
+"opp": "Andreas Jakob",
+"sets": [
+[
+7,
+11
+],
+[
+9,
+11
+],
+[
+9,
+11
+]
+],
+"oq": null,
+"win": false,
+"pid": "PA383881A",
+"ottr": null
+},
+{
+"d": "2026-12-03",
+"lg": "kk3",
+"team": "DJK SV RW Finthen IX",
+"pos": "3-4",
+"opp": "Gerhard Geißner",
+"sets": [
+[
+11,
+7
+],
+[
+6,
+11
+],
+[
+11,
+8
+],
+[
+7,
+11
+],
+[
+11,
+8
+]
+],
+"oq": null,
+"win": true,
+"pid": "P917EF818",
+"ottr": null
+},
+{
+"d": "2026-12-03",
+"lg": "kk3",
+"team": "DJK SV RW Finthen IX",
+"pos": "4-4",
+"opp": "Matthias König",
+"sets": [
+[
+11,
+9
+],
+[
+11,
+6
+],
+[
+8,
+11
+],
+[
+11,
+6
+]
+],
+"oq": null,
+"win": true,
+"pid": "P14D697011",
+"ottr": null
+}
+],
+"doubles": [
+{
+"p": "Lukas Heininger",
+"w": 2,
+"l": 1
+},
+{
+"p": "Sabrina Krost",
+"w": 0,
+"l": 2
+},
+{
+"p": "Winfried Beckhaus",
+"w": 0,
+"l": 1
+},
+{
+"p": "Detlef Schmelzer",
+"w": 0,
+"l": 1
+}
+],
+"doublesNote": "Doppel nur 3. Kreisklasse (Mombach VI)",
+"posBilanz": {
+"kk3": {
+"3": "4:3",
+"4": "5:2"
+}
+}
+},
+"club": [
+{
+"team": "Erwachsene",
+"league": "Kreisliga Gruppe B",
+"rank": 2,
+"pts": "14:4",
+"ics": "webcal://www.mytischtennis.de/community/exportICSCalendar?teamIds=3082461",
+"tim": false
+},
+{
+"team": "Erwachsene II",
+"league": "1. Kreisklasse Gruppe A",
+"rank": 10,
+"pts": "0:18",
+"ics": "webcal://www.mytischtennis.de/community/exportICSCalendar?teamIds=3081024",
+"tim": false
+},
+{
+"team": "Erwachsene III",
+"league": "2. Kreisklasse Gruppe A",
+"rank": 1,
+"pts": "17:1",
+"ics": "webcal://www.mytischtennis.de/community/exportICSCalendar?teamIds=3081574",
+"tim": false
+},
+{
+"team": "Erwachsene IV",
+"league": "2. Kreisklasse Gruppe B",
+"rank": 2,
+"pts": "12:6",
+"ics": "webcal://www.mytischtennis.de/community/exportICSCalendar?teamIds=3082418",
+"tim": false
+},
+{
+"team": "Erwachsene V",
+"league": "2. Kreisklasse Gruppe A",
+"rank": 9,
+"pts": "4:14",
+"ics": "webcal://www.mytischtennis.de/community/exportICSCalendar?teamIds=3082086",
+"tim": true
+},
+{
+"team": "Erwachsene VI",
+"league": "3. Kreisklasse",
+"rank": 12,
+"pts": "4:20",
+"ics": "webcal://www.mytischtennis.de/community/exportICSCalendar?teamIds=3082244",
+"tim": true
+},
+{
+"team": "Jugend 19",
+"league": "Jugend 19 1. Kreisklasse (HR)",
+"rank": 7,
+"pts": "5:11",
+"ics": "webcal://www.mytischtennis.de/community/exportICSCalendar?teamIds=3154845",
+"tim": false
+}
+],
+"pokal": {
+"name": "E-Pokal Mainz",
+"short": "E-Pokal",
+"round": "Achtelfinale",
+"myTeam": "Mombacher TV VI",
+"url": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielplan/gesamt",
+"system": "Modifiziertes Swaythling-Cup-System: 3 Spieler je Team, wer zuerst 4 Spiele gewinnt, ist weiter.",
+"games": [
+{
+"d": "2026-09-07",
+"t": "20:00",
+"nr": "521",
+"h": "DJK SV RW Finthen VIII",
+"a": "TGM Gonsenheim VI",
+"r": "4:0",
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237075/DJK_SV_RW_Finthen_VIII-vs-TGM_Gonsenheim_VI"
+},
+{
+"d": "2026-09-24",
+"t": "19:15",
+"nr": "524",
+"h": "Post SV Mainz II",
+"a": "TGM Budenheim VII",
+"r": "4:1",
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237071/Post_SV_Mainz_II-vs-TGM_Budenheim_VII"
+},
+{
+"d": "2026-11-06",
+"t": "20:00",
+"nr": "520",
+"h": "TV Mainz-Zahlbach IV",
+"a": "SG Selzen-Köngernheim 4 IV",
+"r": "4:2",
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237073/TV_Mainz-Zahlbach_IV-vs-SG_Selzen-K%C3%B6ngernheim_4_IV"
+},
+{
+"d": "2026-11-09",
+"t": "20:15",
+"nr": "525",
+"h": "TGM Budenheim VIII",
+"a": "TSV Ebersheim IV",
+"r": "0:4",
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237070/TGM_Budenheim_VIII-vs-TSV_Ebersheim_IV"
+},
+{
+"d": "2026-12-08",
+"t": "20:00",
+"nr": "523",
+"h": "DJK Moguntia Bretzenheim III",
+"a": "SG Selzen-Köngernheim 3 III",
+"r": "0:4",
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237072/DJK_Moguntia_Bretzenheim_III-vs-SG_Selzen-K%C3%B6ngernheim_3_III"
+},
+{
+"d": "2026-12-08",
+"t": "20:00",
+"nr": "527",
+"h": "TTV Nierstein VI",
+"a": "TSV Ebersheim III",
+"r": "1:4",
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237074/TTV_Nierstein_VI-vs-TSV_Ebersheim_III"
+},
+{
+"d": "2026-12-18",
+"t": "19:30",
+"nr": "526",
+"h": "BSV KMW Mainz/SVW Mainz (SG) IV",
+"a": "Mombacher TV VI",
+"r": null,
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237076/BSV_KMW_Mainz--SVW_Mainz_(SG)_IV-vs-Mombacher_TV_VI"
+},
+{
+"d": "2026-12-20",
+"t": "10:30",
+"nr": "522",
+"h": "TGM Gonsenheim VII",
+"a": "BSV KMW Mainz/SVW Mainz (SG) III",
+"r": null,
+"link": null
+}
+]
+}
+}
