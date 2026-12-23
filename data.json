@@ -3455,7 +3455,8 @@
 "h": "Post SV Mainz II",
 "a": "Mombacher TV VI",
 "r": null,
-"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielplan/gesamt"
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielplan/gesamt",
+"rd": "Viertelfinale"
 },
 {
 "d": "2027-02-28",
@@ -3464,7 +3465,8 @@
 "h": "DJK SV RW Finthen VIII",
 "a": "TSV Ebersheim III",
 "r": null,
-"link": null
+"link": null,
+"rd": "Viertelfinale"
 },
 {
 "d": "2027-02-28",
@@ -3473,7 +3475,8 @@
 "h": "TV Mainz-Zahlbach IV",
 "a": "BSV KMW Mainz/SVW Mainz (SG) III",
 "r": null,
-"link": null
+"link": null,
+"rd": "Viertelfinale"
 },
 {
 "d": "2027-02-28",
@@ -3482,7 +3485,8 @@
 "h": "TSV Ebersheim IV",
 "a": "SG Selzen-Köngernheim 3 III",
 "r": null,
-"link": null
+"link": null,
+"rd": "Viertelfinale"
 },
 {
 "d": "2026-09-07",
@@ -3491,7 +3495,8 @@
 "h": "DJK SV RW Finthen VIII",
 "a": "TGM Gonsenheim VI",
 "r": "4:0",
-"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237075/DJK_SV_RW_Finthen_VIII-vs-TGM_Gonsenheim_VI"
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237075/DJK_SV_RW_Finthen_VIII-vs-TGM_Gonsenheim_VI",
+"rd": "Achtelfinale"
 },
 {
 "d": "2026-09-24",
@@ -3500,7 +3505,8 @@
 "h": "Post SV Mainz II",
 "a": "TGM Budenheim VII",
 "r": "4:1",
-"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237071/Post_SV_Mainz_II-vs-TGM_Budenheim_VII"
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237071/Post_SV_Mainz_II-vs-TGM_Budenheim_VII",
+"rd": "Achtelfinale"
 },
 {
 "d": "2026-11-06",
@@ -3509,7 +3515,8 @@
 "h": "TV Mainz-Zahlbach IV",
 "a": "SG Selzen-Köngernheim 4 IV",
 "r": "4:2",
-"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237073/TV_Mainz-Zahlbach_IV-vs-SG_Selzen-K%C3%B6ngernheim_4_IV"
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237073/TV_Mainz-Zahlbach_IV-vs-SG_Selzen-K%C3%B6ngernheim_4_IV",
+"rd": "Achtelfinale"
 },
 {
 "d": "2026-11-09",
@@ -3518,7 +3525,8 @@
 "h": "TGM Budenheim VIII",
 "a": "TSV Ebersheim IV",
 "r": "0:4",
-"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237070/TGM_Budenheim_VIII-vs-TSV_Ebersheim_IV"
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237070/TGM_Budenheim_VIII-vs-TSV_Ebersheim_IV",
+"rd": "Achtelfinale"
 },
 {
 "d": "2026-12-08",
@@ -3527,7 +3535,8 @@
 "h": "DJK Moguntia Bretzenheim III",
 "a": "SG Selzen-Köngernheim 3 III",
 "r": "0:4",
-"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237072/DJK_Moguntia_Bretzenheim_III-vs-SG_Selzen-K%C3%B6ngernheim_3_III"
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237072/DJK_Moguntia_Bretzenheim_III-vs-SG_Selzen-K%C3%B6ngernheim_3_III",
+"rd": "Achtelfinale"
 },
 {
 "d": "2026-12-08",
@@ -3536,7 +3545,8 @@
 "h": "TTV Nierstein VI",
 "a": "TSV Ebersheim III",
 "r": "1:4",
-"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237074/TTV_Nierstein_VI-vs-TSV_Ebersheim_III"
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237074/TTV_Nierstein_VI-vs-TSV_Ebersheim_III",
+"rd": "Achtelfinale"
 },
 {
 "d": "2026-12-18",
@@ -3545,7 +3555,8 @@
 "h": "BSV KMW Mainz/SVW Mainz (SG) IV",
 "a": "Mombacher TV VI",
 "r": "3:4",
-"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237076/BSV_KMW_Mainz--SVW_Mainz_(SG)_IV-vs-Mombacher_TV_VI"
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237076/BSV_KMW_Mainz--SVW_Mainz_(SG)_IV-vs-Mombacher_TV_VI",
+"rd": "Achtelfinale"
 },
 {
 "d": "2026-12-20",
@@ -3554,7 +3565,8 @@
 "h": "TGM Gonsenheim VII",
 "a": "BSV KMW Mainz/SVW Mainz (SG) III",
 "r": "0:4",
-"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237077/TGM_Gonsenheim_VII-vs-BSV_KMW_Mainz--SVW_Mainz_(SG)_III"
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237077/TGM_Gonsenheim_VII-vs-BSV_KMW_Mainz--SVW_Mainz_(SG)_III",
+"rd": "Achtelfinale"
 }
 ]
 }
