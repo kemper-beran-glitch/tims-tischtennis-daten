@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-18",
+"stand": "2026-12-23",
 "leagues": {
 "kk3": {
 "name": "3. Kreisklasse",
@@ -2766,7 +2766,7 @@
 "tim": {
 "name": "Tim Frederik Beran",
 "club": "Mombacher TV",
-"ttr": 1234,
+"ttr": null,
 "qttr": 1158,
 "pid": "P16D97A827",
 "profile": "https://www.mytischtennis.de/click-tt/spieler/P16D97A827/spielerportrait",
@@ -3443,11 +3443,47 @@
 "pokal": {
 "name": "E-Pokal Mainz",
 "short": "E-Pokal",
-"round": "Achtelfinale",
+"round": "Viertelfinale",
 "myTeam": "Mombacher TV VI",
 "url": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielplan/gesamt",
 "system": "Modifiziertes Swaythling-Cup-System: 3 Spieler je Team, wer zuerst 4 Spiele gewinnt, ist weiter.",
 "games": [
+{
+"d": "2027-02-08",
+"t": "19:15",
+"nr": "530",
+"h": "Post SV Mainz II",
+"a": "Mombacher TV VI",
+"r": null,
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielplan/gesamt"
+},
+{
+"d": "2027-02-28",
+"t": "15:00",
+"nr": "531",
+"h": "DJK SV RW Finthen VIII",
+"a": "TSV Ebersheim III",
+"r": null,
+"link": null
+},
+{
+"d": "2027-02-28",
+"t": "15:00",
+"nr": "532",
+"h": "TV Mainz-Zahlbach IV",
+"a": "BSV KMW Mainz/SVW Mainz (SG) III",
+"r": null,
+"link": null
+},
+{
+"d": "2027-02-28",
+"t": "15:00",
+"nr": "533",
+"h": "TSV Ebersheim IV",
+"a": "SG Selzen-Köngernheim 3 III",
+"r": null,
+"link": null
+},
 {
 "d": "2026-09-07",
 "t": "20:00",
@@ -3508,7 +3544,7 @@
 "nr": "526",
 "h": "BSV KMW Mainz/SVW Mainz (SG) IV",
 "a": "Mombacher TV VI",
-"r": null,
+"r": "3:4",
 "link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237076/BSV_KMW_Mainz--SVW_Mainz_(SG)_IV-vs-Mombacher_TV_VI"
 },
 {
@@ -3517,8 +3553,8 @@
 "nr": "522",
 "h": "TGM Gonsenheim VII",
 "a": "BSV KMW Mainz/SVW Mainz (SG) III",
-"r": null,
-"link": null
+"r": "0:4",
+"link": "https://www.mytischtennis.de/click-tt/RTTVR/P_26--27/pokalspiele/E_Pokal/gruppe/518640/spielbericht/16237077/TGM_Gonsenheim_VII-vs-BSV_KMW_Mainz--SVW_Mainz_(SG)_III"
 }
 ]
 }
