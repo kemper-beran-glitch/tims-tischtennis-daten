@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-23",
+"stand": "2026-12-24",
 "leagues": {
 "kk3": {
 "name": "3. Kreisklasse",
@@ -738,7 +738,7 @@
 },
 {
 "d": "2027-01-20",
-"t": "20:00",
+"t": "20:15",
 "h": "DJK SV RW Finthen VIII",
 "a": "Mombacher TV VI",
 "r": null
@@ -2581,13 +2581,6 @@
 {
 "d": "2027-02-22",
 "t": "19:30",
-"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
-"a": "Mombacher TV III",
-"r": null
-},
-{
-"d": "2027-02-22",
-"t": "19:30",
 "h": "Mombacher TV V",
 "a": "DJK Moguntia Bretzenheim II",
 "r": null
@@ -2646,6 +2639,13 @@
 "t": "20:00",
 "h": "SG TT Laubenheim III",
 "a": "TSV Schott Mainz III",
+"r": null
+},
+{
+"d": "2027-03-10",
+"t": "19:30",
+"h": "TuS Lörzweiler/TuS Nackenheim (SG) II",
+"a": "Mombacher TV III",
 "r": null
 },
 {
