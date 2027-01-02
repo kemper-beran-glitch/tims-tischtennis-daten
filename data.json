@@ -1,5 +1,5 @@
 {
-"stand": "2027-01-01",
+"stand": "2027-01-02",
 "leagues": {
 "kk3": {
 "name": "3. Kreisklasse",
@@ -997,7 +997,7 @@
 },
 {
 "d": "2027-03-10",
-"t": "20:00",
+"t": "20:15",
 "h": "DJK SV RW Finthen VIII",
 "a": "TGM Budenheim VII",
 "r": null
@@ -1150,17 +1150,17 @@
 "r": null
 },
 {
-"d": "2027-04-07",
-"t": "20:00",
-"h": "SG Selzen-Köngernheim III",
-"a": "TGM Budenheim VII",
-"r": null
-},
-{
 "d": "2027-04-08",
 "t": "19:15",
 "h": "Post SV Mainz II",
 "a": "TGM Gonsenheim VI",
+"r": null
+},
+{
+"d": "2027-04-08",
+"t": "20:00",
+"h": "SG Selzen-Köngernheim III",
+"a": "TGM Budenheim VII",
 "r": null
 },
 {
